@@ -8,7 +8,8 @@
     <style>
         body {
             background-color:cinza;
-            color:purple 25pt arial;
+            color:purple 
+            font: 25pt arial;
         }
         h1 {
             color:Black;
@@ -28,7 +29,7 @@
     var nome = prompt("qual é seu nome");
   window.alert("esse site pode conter algum tipo de virus");
   window.confirm("esse site pode ser nocivo");
-    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome;
+    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!";
     </script>
 </body>
 
