@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meu primeiro programa</title>
+
+    <style>
+        body {
+            background-color:cinza;
+            color:Black 
+
+        }
+        h1 {
+            color:Black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1  id="titulo">bem vindo, </h1>
+    <h2> por que deveria comprar um carro?</h2>
+    <p> carros no <em>precinho</em>,na xcarros melhores preços vc encontra aqui <br> então pense bem </p>
+    <br><img src="Screenshot_20261209_232345_Gallery.jpg" width="150" height="90">
+    <br><button> COMFIRMA COMPRA</button>
+    <script>
+    var nome = prompt("qual é seu nome");
+  window.alert("esse site pode pedir informações pessoais");
+  window.confirm("esse precisa de informações pessoais");
+    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!"
+    </script>
+</body>
+
+</html>
