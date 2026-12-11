@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
@@ -27,8 +27,8 @@
     <br><button> COMFIRMA COMPRA</button>
 <script>
     var nome = prompt("qual é seu nome");
-  window.alert("esse site pode conter algum tipo de virus");
-  window.confirm("esse site pode ser nocivo");
+  window.alert("informações pessoais podem ser solicitadas");
+  window.confirm("esse site pode precisar de informações pessoais para continuar");
     document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!";
     </script>
 </body>
