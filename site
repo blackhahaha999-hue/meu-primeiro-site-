@@ -8,8 +8,8 @@
     <style>
         body {
             background-color:cinza;
-            color:purple 
-            font: 25pt arial;
+            color:Black 
+            
         }
         h1 {
             color:Black;
@@ -22,14 +22,14 @@
 
     <h1  id="titulo">bem vindo, </h1>
     <h2> por que deveria comprar um carro?</h2>
-    <br><p> carros no <em>precinho</em>,na xcarros melhores preços vc encontra aqui <br> então pense bem </p>
+    <p> carros no <em>precinho</em>,na xcarros melhores preços vc encontra aqui <br> então pense bem </p>
     <br><img src="Screenshot_20261209_232345_Gallery.jpg" width="150" height="90">
     <br><button> COMFIRMA COMPRA</button>
-<script>
+    <script>
     var nome = prompt("qual é seu nome");
-  window.alert("informações pessoais podem ser solicitadas");
-  window.confirm("esse site pode precisar de informações pessoais para continuar");
-    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!";
+  window.alert("esse site pode pedir informações pessoais");
+  window.confirm("esse precisa de informações pessoais");
+    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!"
     </script>
 </body>
 
