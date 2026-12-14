@@ -1,0 +1,4 @@
+var nome = prompt("qual é seu nome");
+  window.alert("esse site pode pedir informações pessoais");
+  window.confirm("esse precisa de informações pessoais");
+    document.getElementById("titulo").innerText = "bem vindo,  ao xcarros" + nome + "!"
