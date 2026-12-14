@@ -1,4 +1,27 @@
 body {
     background-color: #111318;
     color: white;
+    font-family: georgia;
 }
+
+  h1 {
+     color:red;
+      font-family: georgia;
+      
+  }
+
+button {
+    background-color: red;
+    color: black;
+    width: 180px;
+    height: 45px;
+    
+    position: relative;
+    top: 5px;
+    lefet: 5px;
+    
+    font-weight: bold;
+    font-family: georgia;
+    
+}
+     
